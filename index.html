@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en" class="dark">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hans Soni — Cybersecurity &amp; Software Engineer</title>
-  <meta name="description" content=" Hans Soni: security-first software engineer building secure real-time apps, phishing analyzers and accessibility tools.">
+  <meta name="description"
+    content=" Hans Soni: security-first software engineer building secure real-time apps, phishing analyzers and accessibility tools.">
   <meta name="author" content="Hans Soni">
   <meta name="google-site-verification" content="FokCD3GyLhN6XTqAY3CKc6QLsP_dEla6Gr9uvaJ4KO4">
   <meta property="og:type" content="website">
@@ -13,39 +15,68 @@
   <meta property="og: description" content=" Security-first software engineering portfolio of Hans Soni.">
   <meta property="og:image" content="assets/og-preview.jpg">
   <link rel="canonical" href="https://hans-soni.github.io/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23090b0f'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='monospace' font-size='30' font-weight='700' fill='%23b7ff32'%3EHS%3C/text%3E%3C/svg%3E">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23090b0f'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='monospace' font-size='30' font-weight='700' fill='%23b7ff32'%3EHS%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="custom.css">
 </head>
+
 <body>
   <div class="relative min-h-screen">
     <canvas id="matrix-canvas" aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 opacity-40"></canvas>
     <div aria-hidden="true" class="scanlines pointer-events-none fixed inset-0 -z-10"></div>
-    <div id="scroll-progress" aria-hidden="true" class="fixed inset-x-0 top-0 z-50 h-1 origin-left" style="transform: scaleX(0); background: var(--gradient-neon)"></div>
+    <div id="scroll-progress" aria-hidden="true" class="fixed inset-x-0 top-0 z-50 h-1 origin-left"
+      style="transform: scaleX(0); background: var(--gradient-neon)"></div>
 
     <nav aria-label="Primary navigation" class="primary-navigation fixed z-40 font-mono text-xs md:text-sm">
       <div class="desktop-navigation glass flex gap-1 rounded-full px-2 py-2">
-        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground" href="#about">about</a>
-        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground" href="#skills">skills</a>
-        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground" href="#projects">projects</a>
-        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground" href="#education">education</a>
-        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground" href="#experience">experience</a>
-        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground" href="#contact">contact</a>
-        <a href="assets/Hans_Soni_Resume.pdf" target="_blank" rel="noreferrer" class="flex items-center gap-1 rounded-full bg-primary px-3 py-1.5 font-semibold text-primary-foreground">
-          <svg aria-hidden="true" viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h8"></path></svg>
+        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground"
+          href="#about">about</a>
+        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground"
+          href="#skills">skills</a>
+        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground"
+          href="#projects">projects</a>
+        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground"
+          href="#education">education</a>
+        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground"
+          href="#experience">experience</a>
+        <a class="rounded-full px-3 py-1.5 text-muted-foreground transition hover:bg-primary hover:text-primary-foreground"
+          href="#contact">contact</a>
+        <a href="assets/Hans_Soni_Resume.pdf" target="_blank" rel="noreferrer"
+          class="flex items-center gap-1 rounded-full bg-primary px-3 py-1.5 font-semibold text-primary-foreground">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <path d="M14 2v6h6M8 13h8M8 17h8"></path>
+          </svg>
           resume
         </a>
-        <a href="assets/Hans_Soni_Resume.pdf" download="Hans_Soni_Resume.pdf" aria-label="Download resume" class="grid place-items-center rounded-full px-2 text-neon-lime">
-          <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5M12 15V3"></path></svg>
+        <a href="assets/Hans_Soni_Resume.pdf" download="Hans_Soni_Resume.pdf" aria-label="Download resume"
+          class="grid place-items-center rounded-full px-2 text-neon-lime">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <path d="m7 10 5 5 5-5M12 15V3"></path>
+          </svg>
         </a>
       </div>
       <div class="mobile-navigation">
-        <button id="mobile-menu-toggle" type="button" class="glass grid h-12 w-12 place-items-center rounded-full text-neon-lime" aria-label="Open navigation menu" aria-controls="mobile-navigation-menu" aria-expanded="false">
-          <svg aria-hidden="true" viewBox="0 0 24 24" class="mobile-menu-icon mobile-menu-icon-open h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
-          <svg aria-hidden="true" viewBox="0 0 24 24" class="mobile-menu-icon mobile-menu-icon-close h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+        <button id="mobile-menu-toggle" type="button"
+          class="glass grid h-12 w-12 place-items-center rounded-full text-neon-lime" aria-label="Open navigation menu"
+          aria-controls="mobile-navigation-menu" aria-expanded="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="mobile-menu-icon mobile-menu-icon-open h-6 w-6" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="mobile-menu-icon mobile-menu-icon-close h-6 w-6"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="m6 6 12 12M18 6 6 18"></path>
+          </svg>
         </button>
         <div id="mobile-navigation-menu" class="mobile-navigation-menu glass neon-border rounded-2xl p-2" hidden>
           <a href="#home">home</a>
@@ -61,65 +92,142 @@
       </div>
     </nav>
 
-    <header id="home" class="relative mx-auto grid min-h-screen max-w-6xl items-center gap-12 px-6 pt-28 md:grid-cols-[1.3fr_1fr]">
+    <header id="home"
+      class="relative mx-auto grid min-h-screen max-w-6xl items-center gap-12 px-6 pt-28 md:grid-cols-[1.3fr_1fr]">
       <div class="relative order-2 md:order-1">
         <p class="font-mono text-neon-lime"><span class="text-muted-foreground">root@hans:~$</span> whoami</p>
-        <h1 class="animate-glitch mt-4 text-6xl font-bold leading-none tracking-tighter md:text-8xl">HANS<br><span class="text-neon"><span id="scramble-name">SONI.</span></span></h1>
-        <p class="mt-6 font-mono text-lg md:text-2xl">&gt; <span id="typed-role"></span><span class="animate-blink text-neon-lime">▌</span></p>
-        <p class="mt-6 max-w-xl text-muted-foreground">I think about how a system can be secure before I decide how to break it.</p>
+        <h1 class="animate-glitch mt-4 text-6xl font-bold leading-none tracking-tighter md:text-8xl">HANS<br><span
+            class="text-neon"><span id="scramble-name">SONI.</span></span></h1>
+        <p class="mt-6 font-mono text-lg md:text-2xl">&gt; <span id="typed-role"></span><span
+            class="animate-blink text-neon-lime">▌</span></p>
+        <p class="mt-6 max-w-xl text-muted-foreground">I think about how a system can be secure before I decide how to
+          break it.</p>
         <div class="mt-8 flex flex-wrap gap-3">
-          <a href="assets/Hans_Soni_Resume.pdf" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground shadow-[0_0_40px_var(--neon-lime)] transition hover:scale-105">
-            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h8"></path></svg>
+          <a href="assets/Hans_Soni_Resume.pdf" target="_blank" rel="noreferrer"
+            class="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground shadow-[0_0_40px_var(--neon-lime)] transition hover:scale-105">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <path d="M14 2v6h6M8 13h8M8 17h8"></path>
+            </svg>
             View resume
           </a>
-          <a href="assets/Hans_Soni_Resume.pdf" download="Hans_Soni_Resume.pdf" class="neon-border glass inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold transition hover:scale-105">
-            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5M12 15V3"></path></svg>
+          <a href="assets/Hans_Soni_Resume.pdf" download="Hans_Soni_Resume.pdf"
+            class="neon-border glass inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold transition hover:scale-105">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <path d="m7 10 5 5 5-5M12 15V3"></path>
+            </svg>
             Download
           </a>
         </div>
         <div class="mt-6 flex gap-3" aria-label="Social links">
-          <a href="https://github.com/Hans-Soni" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="glass grid h-12 w-12 place-items-center rounded-2xl transition hover:shadow-[0_0_25px_currentColor] text-neon-lime">
-            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.47-.28-5.06-1.23-5.06-5.5 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.04-1.15 3.04-1.15.61 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3.01 0 4.28-2.6 5.21-5.08 5.49.4.35.75 1.02.75 2.06v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"></path></svg>
+          <a href="https://github.com/Hans-Soni" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+            class="glass grid h-12 w-12 place-items-center rounded-2xl transition hover:shadow-[0_0_25px_currentColor] text-neon-lime">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor">
+              <path
+                d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.47-.28-5.06-1.23-5.06-5.5 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.04-1.15 3.04-1.15.61 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3.01 0 4.28-2.6 5.21-5.08 5.49.4.35.75 1.02.75 2.06v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z">
+              </path>
+            </svg>
           </a>
-          <a href="https://www.linkedin.com/in/hans-soni-59b294352" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="glass grid h-12 w-12 place-items-center rounded-2xl transition hover:shadow-[0_0_25px_currentColor] text-neon-cyan">
-            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.34 18H5.67V9.4h2.67ZM7 8.23a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1ZM18.34 18h-2.67v-4.18c0-1-.02-2.3-1.4-2.3-1.4 0-1.62 1.1-1.62 2.23V18H9.98V9.4h2.56v1.17h.04a2.8 2.8 0 0 1 2.52-1.39c2.7 0 3.2 1.78 3.2 4.1Z"></path></svg>
+          <a href="https://www.linkedin.com/in/hans-soni-59b294352" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            class="glass grid h-12 w-12 place-items-center rounded-2xl transition hover:shadow-[0_0_25px_currentColor] text-neon-cyan">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor">
+              <path
+                d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.34 18H5.67V9.4h2.67ZM7 8.23a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1ZM18.34 18h-2.67v-4.18c0-1-.02-2.3-1.4-2.3-1.4 0-1.62 1.1-1.62 2.23V18H9.98V9.4h2.56v1.17h.04a2.8 2.8 0 0 1 2.52-1.39c2.7 0 3.2 1.78 3.2 4.1Z">
+              </path>
+            </svg>
           </a>
-          <a href="https://www.credly.com/users/hans-soni/badges/credly" target="_blank" rel="noopener noreferrer" aria-label="Credly" class="glass grid h-12 w-12 place-items-center rounded-2xl transition hover:shadow-[0_0_25px_currentColor] text-neon-amber">
-            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"></circle><path d="m8.5 13-1 8 4.5-2.5 4.5 2.5-1-8"></path></svg>
+          <a href="https://www.credly.com/users/hans-soni/badges/credly" target="_blank" rel="noopener noreferrer"
+            aria-label="Credly"
+            class="glass grid h-12 w-12 place-items-center rounded-2xl transition hover:shadow-[0_0_25px_currentColor] text-neon-amber">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"></circle>
+              <path d="m8.5 13-1 8 4.5-2.5 4.5 2.5-1-8"></path>
+            </svg>
           </a>
-          <a href="https://www.skills.google/public_profiles/e68808c6-c66b-4b9d-bb3f-3aa6d3e7564f" target="_blank" rel="noopener noreferrer" aria-label="Google Skills" class="glass grid h-12 w-12 place-items-center rounded-2xl transition hover:shadow-[0_0_25px_currentColor] text-neon-pink">
-            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M12 10.2v3.9h5.4c-.2 1.2-.9 2.2-1.9 2.9l3.1 2.4c1.8-1.7 2.8-4.2 2.8-7.2 0-.7-.1-1.4-.2-2H12Zm-6.1 3.2-.7.5-2.7 2.1C4.2 19.1 7.8 21.3 12 21.3c2.5 0 4.6-.8 6.2-2.1l-3.1-2.4c-.9.6-1.9 1-3.1 1-2.4 0-4.5-1.6-5.2-3.8l-.9-.6Zm-3.4-3.4A9.2 9.2 0 0 0 2 12c0 1.5.4 2.9 1.1 4.1l3.4-2.6a5.5 5.5 0 0 1 0-3L2.5 10Zm9.5-7.3c-4.2 0-7.8 2.2-9.5 5.5l3.4 2.6c.8-2.2 2.8-3.8 5.2-3.8 1.4 0 2.7.5 3.7 1.5l2.8-2.8c-1.8-1.8-4.2-3-7.1-3Z"></path></svg>
+          <a href="https://www.skills.google/public_profiles/e68808c6-c66b-4b9d-bb3f-3aa6d3e7564f" target="_blank"
+            rel="noopener noreferrer" aria-label="Google Skills"
+            class="glass grid h-12 w-12 place-items-center rounded-2xl transition hover:shadow-[0_0_25px_currentColor] text-neon-pink">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor">
+              <path
+                d="M12 10.2v3.9h5.4c-.2 1.2-.9 2.2-1.9 2.9l3.1 2.4c1.8-1.7 2.8-4.2 2.8-7.2 0-.7-.1-1.4-.2-2H12Zm-6.1 3.2-.7.5-2.7 2.1C4.2 19.1 7.8 21.3 12 21.3c2.5 0 4.6-.8 6.2-2.1l-3.1-2.4c-.9.6-1.9 1-3.1 1-2.4 0-4.5-1.6-5.2-3.8l-.9-.6Zm-3.4-3.4A9.2 9.2 0 0 0 2 12c0 1.5.4 2.9 1.1 4.1l3.4-2.6a5.5 5.5 0 0 1 0-3L2.5 10Zm9.5-7.3c-4.2 0-7.8 2.2-9.5 5.5l3.4 2.6c.8-2.2 2.8-3.8 5.2-3.8 1.4 0 2.7.5 3.7 1.5l2.8-2.8c-1.8-1.8-4.2-3-7.1-3Z">
+              </path>
+            </svg>
           </a>
-          <a href="mailto:hanssureshsoni@gmail.com" aria-label="Email" class="glass grid h-12 w-12 place-items-center rounded-2xl transition hover:shadow-[0_0_25px_currentColor] text-neon-pink">
-            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.99 5.73a2 2 0 0 1-2.01 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+          <a href="mailto:hanssureshsoni@gmail.com" aria-label="Email"
+            class="glass grid h-12 w-12 place-items-center rounded-2xl transition hover:shadow-[0_0_25px_currentColor] text-neon-pink">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m22 7-8.99 5.73a2 2 0 0 1-2.01 0L2 7"></path>
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            </svg>
           </a>
         </div>
       </div>
 
       <div class="relative order-1 mx-auto md:order-2">
-        <div aria-hidden="true" class="absolute -inset-4 rounded-full" style="background: conic-gradient(var(--neon-lime), var(--neon-cyan), var(--neon-pink), var(--neon-lime))"></div>
-        <div aria-hidden="true" class="absolute -inset-10 rounded-full border border-dashed border-neon-cyan opacity-50"></div>
-        <img src="assets/hans-soni.png" alt="Hans Soni" width="460" height="460" class="relative h-60 w-60 rounded-full border-4 border-background object-cover md:h-80 md:w-80">
-        <span class="glass absolute -left-6 bottom-6 rounded-full px-4 py-2 font-mono text-xs text-neon-lime">🔒 security-first</span>
-        <span class="glass absolute -right-4 top-6 rounded-full px-4 py-2 font-mono text-xs text-neon-pink">&lt;/&gt; full-stack</span>
+        <div aria-hidden="true" class="absolute -inset-4 rounded-full"
+          style="background: conic-gradient(var(--neon-lime), var(--neon-cyan), var(--neon-pink), var(--neon-lime))">
+        </div>
+        <div aria-hidden="true"
+          class="absolute -inset-10 rounded-full border border-dashed border-neon-cyan opacity-50"></div>
+        <img src="assets/hans-soni.png" alt="Hans Soni" width="460" height="460"
+          class="relative h-60 w-60 rounded-full border-4 border-background object-cover md:h-80 md:w-80">
+        <span class="glass absolute -left-6 bottom-6 rounded-full px-4 py-2 font-mono text-xs text-neon-lime">🔒
+          security-first</span>
+        <span class="glass absolute -right-4 top-6 rounded-full px-4 py-2 font-mono text-xs text-neon-pink">&lt;/&gt;
+          full-stack</span>
       </div>
     </header>
 
-    <div aria-label="Skills ticker" class="-rotate-2 overflow-hidden border-y border-border bg-primary py-4 text-primary-foreground">
+    <div aria-label="Skills ticker"
+      class="-rotate-2 overflow-hidden border-y border-border bg-primary py-4 text-primary-foreground">
       <div class="animate-marquee flex w-max gap-10 whitespace-nowrap font-mono text-xl font-semibold">
-        <span>ENCRYPT</span><span>✦</span><span>DEFEND</span><span>✦</span><span>BUILD</span><span>✦</span><span>SHIP</span><span>✦</span><span>BREAK IT FIRST</span><span>✦</span><span>150+ LEETCODE</span><span>✦</span><span>CTF SOLVER</span><span>✦</span>
-        <span>ENCRYPT</span><span>✦</span><span>DEFEND</span><span>✦</span><span>BUILD</span><span>✦</span><span>SHIP</span><span>✦</span><span>BREAK IT FIRST</span><span>✦</span><span>150+ LEETCODE</span><span>✦</span><span>CTF SOLVER</span><span>✦</span>
+        <span>ENCRYPT</span><span>✦</span><span>DEFEND</span><span>✦</span><span>BUILD</span><span>✦</span><span>SHIP</span><span>✦</span><span>BREAK
+          IT FIRST</span><span>✦</span><span>150+ LEETCODE</span><span>✦</span><span>CTF SOLVER</span><span>✦</span>
+        <span>ENCRYPT</span><span>✦</span><span>DEFEND</span><span>✦</span><span>BUILD</span><span>✦</span><span>SHIP</span><span>✦</span><span>BREAK
+          IT FIRST</span><span>✦</span><span>150+ LEETCODE</span><span>✦</span><span>CTF SOLVER</span><span>✦</span>
       </div>
     </div>
 
     <section id="about" class="mx-auto max-w-6xl px-6 py-24">
-      <div class="reveal"><p class="font-mono text-sm text-neon-lime">// about</p><h2 class="mt-2 text-4xl font-bold md:text-6xl">Security-first by design.</h2></div>
+      <div class="reveal">
+        <p class="font-mono text-sm text-neon-lime">// about</p>
+        <h2 class="mt-2 text-4xl font-bold md:text-6xl">Security-first by design.</h2>
+      </div>
       <div class="mt-12 grid gap-6 md:grid-cols-3">
-        <div class="reveal md:col-span-2"><div class="glass neon-border h-full rounded-3xl p-8 text-lg leading-relaxed">Computer Science undergraduate at <span class="text-neon-cyan">Parul University</span> (B.Tech CSE, expected 2027). I build software that holds up under pressure, learn quickly by shipping, lead teams with a focus on accessibility, and use AI tools deliberately to move faster without giving up code ownership.</div></div>
-        <div class="reveal"><div class="glass rounded-3xl p-8"><div class="text-6xl font-bold text-neon-lime">150+</div><div class="mt-2 font-mono text-sm text-muted-foreground">LeetCode problems</div></div></div>
-        <div class="reveal"><div class="glass rounded-3xl p-8"><div class="text-6xl font-bold text-neon-pink">4</div><div class="mt-2 font-mono text-sm text-muted-foreground">Enterprise job simulations</div></div></div>
-        <div class="reveal"><div class="glass rounded-3xl p-8"><div class="text-6xl font-bold text-neon-cyan">CTF</div><div class="mt-2 font-mono text-sm text-muted-foreground">CyLab challenge solved</div></div></div>
-        <a href="https://www.skills.google/public_profiles/e68808c6-c66b-4b9d-bb3f-3aa6d3e7564f" target="_blank" rel="noopener noreferrer" class="reveal glass neon-border block h-full rounded-3xl p-8 transition hover:scale-[1.02]" aria-label="View my Google Skills profile and Diamond League ranking">
+        <div class="reveal md:col-span-2">
+          <div class="glass neon-border h-full rounded-3xl p-8 text-lg leading-relaxed">Computer Science undergraduate
+            at <span class="text-neon-cyan">Parul University</span> (B.Tech CSE, expected 2027). I build software that
+            holds up under pressure, learn quickly by shipping, lead teams with a focus on accessibility, and use AI
+            tools deliberately to move faster without giving up code ownership.</div>
+        </div>
+        <div class="reveal">
+          <div class="glass rounded-3xl p-8">
+            <div class="text-6xl font-bold text-neon-lime">150+</div>
+            <div class="mt-2 font-mono text-sm text-muted-foreground">LeetCode problems</div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="glass rounded-3xl p-8">
+            <div class="text-6xl font-bold text-neon-pink">4</div>
+            <div class="mt-2 font-mono text-sm text-muted-foreground">Enterprise job simulations</div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="glass rounded-3xl p-8">
+            <div class="text-6xl font-bold text-neon-cyan">CTF</div>
+            <div class="mt-2 font-mono text-sm text-muted-foreground">CyLab challenge solved</div>
+          </div>
+        </div>
+        <a href="https://www.skills.google/public_profiles/e68808c6-c66b-4b9d-bb3f-3aa6d3e7564f" target="_blank"
+          rel="noopener noreferrer"
+          class="reveal glass neon-border block h-full rounded-3xl p-8 transition hover:scale-[1.02]"
+          aria-label="View my Google Skills profile and Diamond League ranking">
           <div class="text-6xl font-bold text-neon-amber">Top 3</div>
           <div class="mt-2 font-mono text-sm text-muted-foreground">Google Skills Diamond League ranking</div>
         </a>
@@ -127,47 +235,156 @@
     </section>
 
     <section id="skills" class="mx-auto max-w-6xl px-6 py-24">
-      <div class="reveal"><p class="font-mono text-sm text-neon-lime">// stack</p><h2 class="mt-2 text-4xl font-bold md:text-6xl">Arsenal.</h2></div>
+      <div class="reveal">
+        <p class="font-mono text-sm text-neon-lime">// stack</p>
+        <h2 class="mt-2 text-4xl font-bold md:text-6xl">Arsenal.</h2>
+      </div>
       <div class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-        <article class="reveal glass neon-border h-full rounded-3xl p-6"><h3 class="font-mono text-sm text-neon-lime">[ Languages ]</h3><div class="mt-4 flex flex-wrap gap-2"><span class="rounded-full border border-border px-3 py-1 text-sm">C</span><span class="rounded-full border border-border px-3 py-1 text-sm">C++</span><span class="rounded-full border border-border px-3 py-1 text-sm">Java</span><span class="rounded-full border border-border px-3 py-1 text-sm">Python</span><span class="rounded-full border border-border px-3 py-1 text-sm">JavaScript</span><span class="rounded-full border border-border px-3 py-1 text-sm">HTML5</span><span class="rounded-full border border-border px-3 py-1 text-sm">CSS3</span></div></article>
-        <article class="reveal glass neon-border h-full rounded-3xl p-6"><h3 class="font-mono text-sm text-neon-cyan">[ Frontend ]</h3><div class="mt-4 flex flex-wrap gap-2"><span class="rounded-full border border-border px-3 py-1 text-sm">React</span><span class="rounded-full border border-border px-3 py-1 text-sm">Vite</span><span class="rounded-full border border-border px-3 py-1 text-sm">Zustand</span><span class="rounded-full border border-border px-3 py-1 text-sm">React Router</span><span class="rounded-full border border-border px-3 py-1 text-sm">Tailwind</span><span class="rounded-full border border-border px-3 py-1 text-sm">DaisyUI</span></div></article>
-        <article class="reveal glass neon-border h-full rounded-3xl p-6"><h3 class="font-mono text-sm text-neon-pink">[ Backend ]</h3><div class="mt-4 flex flex-wrap gap-2"><span class="rounded-full border border-border px-3 py-1 text-sm">Node.js</span><span class="rounded-full border border-border px-3 py-1 text-sm">Express</span><span class="rounded-full border border-border px-3 py-1 text-sm">REST APIs</span><span class="rounded-full border border-border px-3 py-1 text-sm">Socket.io</span><span class="rounded-full border border-border px-3 py-1 text-sm">Event-Driven</span></div></article>
-        <article class="reveal glass neon-border h-full rounded-3xl p-6"><h3 class="font-mono text-sm text-neon-amber">[ Security ]</h3><div class="mt-4 flex flex-wrap gap-2"><span class="rounded-full border border-border px-3 py-1 text-sm">JWT</span><span class="rounded-full border border-border px-3 py-1 text-sm">bcrypt</span><span class="rounded-full border border-border px-3 py-1 text-sm">Helmet</span><span class="rounded-full border border-border px-3 py-1 text-sm">Rate Limiting</span><span class="rounded-full border border-border px-3 py-1 text-sm">XSS Protection</span><span class="rounded-full border border-border px-3 py-1 text-sm">SSL/TLS</span><span class="rounded-full border border-border px-3 py-1 text-sm">AES-256-GCM</span></div></article>
-        <article class="reveal glass neon-border h-full rounded-3xl p-6"><h3 class="font-mono text-sm text-neon-cyan">[ Data &amp; Tools ]</h3><div class="mt-4 flex flex-wrap gap-2"><span class="rounded-full border border-border px-3 py-1 text-sm">MongoDB</span><span class="rounded-full border border-border px-3 py-1 text-sm">Mongoose</span><span class="rounded-full border border-border px-3 py-1 text-sm">Git</span><span class="rounded-full border border-border px-3 py-1 text-sm">Chrome Extension API</span><span class="rounded-full border border-border px-3 py-1 text-sm">Web Speech API</span></div></article>
-        <article class="reveal glass neon-border h-full rounded-3xl p-6"><h3 class="font-mono text-sm text-neon-lime">[ AI ]</h3><div class="mt-4 flex flex-wrap gap-2"><span class="rounded-full border border-border px-3 py-1 text-sm">LLMs</span><span class="rounded-full border border-border px-3 py-1 text-sm">Generative AI</span></div></article>
+        <article class="reveal glass neon-border h-full rounded-3xl p-6">
+          <h3 class="font-mono text-sm text-neon-lime">[ Languages ]</h3>
+          <div class="mt-4 flex flex-wrap gap-2"><span
+              class="rounded-full border border-border px-3 py-1 text-sm">C</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">C++</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Java</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Python</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">JavaScript</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">HTML5</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">CSS3</span></div>
+        </article>
+        <article class="reveal glass neon-border h-full rounded-3xl p-6">
+          <h3 class="font-mono text-sm text-neon-cyan">[ Frontend ]</h3>
+          <div class="mt-4 flex flex-wrap gap-2"><span
+              class="rounded-full border border-border px-3 py-1 text-sm">React</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Vite</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Zustand</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">React Router</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Tailwind</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">DaisyUI</span></div>
+        </article>
+        <article class="reveal glass neon-border h-full rounded-3xl p-6">
+          <h3 class="font-mono text-sm text-neon-pink">[ Backend ]</h3>
+          <div class="mt-4 flex flex-wrap gap-2"><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Node.js</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Express</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">REST APIs</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Socket.io</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Event-Driven</span></div>
+        </article>
+        <article class="reveal glass neon-border h-full rounded-3xl p-6">
+          <h3 class="font-mono text-sm text-neon-amber">[ Security ]</h3>
+          <div class="mt-4 flex flex-wrap gap-2"><span
+              class="rounded-full border border-border px-3 py-1 text-sm">JWT</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">bcrypt</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Helmet</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Rate Limiting</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">XSS Protection</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">SSL/TLS</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">AES-256-GCM</span></div>
+        </article>
+        <article class="reveal glass neon-border h-full rounded-3xl p-6">
+          <h3 class="font-mono text-sm text-neon-cyan">[ Data &amp; Tools ]</h3>
+          <div class="mt-4 flex flex-wrap gap-2"><span
+              class="rounded-full border border-border px-3 py-1 text-sm">MongoDB</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Mongoose</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Git</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Chrome Extension API</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Web Speech API</span></div>
+        </article>
+        <article class="reveal glass neon-border h-full rounded-3xl p-6">
+          <h3 class="font-mono text-sm text-neon-lime">[ AI ]</h3>
+          <div class="mt-4 flex flex-wrap gap-2"><span
+              class="rounded-full border border-border px-3 py-1 text-sm">LLMs</span><span
+              class="rounded-full border border-border px-3 py-1 text-sm">Generative AI</span></div>
+        </article>
       </div>
     </section>
 
     <section id="projects" class="mx-auto max-w-6xl px-6 py-24">
-      <div class="reveal"><p class="font-mono text-sm text-neon-lime">// projects</p><h2 class="mt-2 text-4xl font-bold md:text-6xl">Things I've shipped.</h2></div>
+      <div class="reveal">
+        <p class="font-mono text-sm text-neon-lime">// projects</p>
+        <h2 class="mt-2 text-4xl font-bold md:text-6xl">Things I've shipped.</h2>
+      </div>
       <div class="mt-12 space-y-8">
-        <a href="https://hans-soni.github.io/Let-s-Connect/" aria-label="Open the Samवाद secure real-time chat project" class="project-card-link reveal glass neon-border group block rounded-3xl p-8 md:p-12">
-          <div class="flex flex-wrap items-baseline justify-between gap-4"><div><span class="font-mono text-sm text-muted-foreground">01</span><h3 class="text-4xl font-bold text-neon-lime md:text-5xl">Samवाद</h3><p class="mt-1 text-muted-foreground">Secure real-time chat platform</p></div><span class="rounded-full border border-border px-3 py-1 font-mono text-xs">● LIVE</span></div>
-          <ul class="mt-8 grid gap-3 md:grid-cols-2"><li class="font-mono text-sm"><span class="text-neon-lime">▹ </span>AES-256-GCM encryption at rest with a twice-daily rotating key ring</li><li class="font-mono text-sm"><span class="text-neon-lime">▹ </span>Short-lived tokens, silent refresh, strict CORS and Arcjet WAF</li><li class="font-mono text-sm"><span class="text-neon-lime">▹ </span>Automated tamper, token-forgery and injection test suite</li><li class="font-mono text-sm"><span class="text-neon-lime">▹ </span>Live presence, read receipts, voice notes, media sharing</li></ul>
+        <a href="https://hans-soni.github.io/Let-s-Connect/" aria-label="Open the Samवाद secure real-time chat project"
+          class="project-card-link reveal glass neon-border group block rounded-3xl p-8 md:p-12">
+          <div class="flex flex-wrap items-baseline justify-between gap-4">
+            <div><span class="font-mono text-sm text-muted-foreground">01</span>
+              <h3 class="text-4xl font-bold text-neon-lime md:text-5xl">Samवाद</h3>
+              <p class="mt-1 text-muted-foreground">Privacy-oriented real-time messaging &amp; WebRTC calling platform
+                (Let's Connect)</p>
+            </div><span class="rounded-full border border-border px-3 py-1 font-mono text-xs">● LIVE</span>
+          </div>
+          <p class="mt-6 leading-relaxed text-muted-foreground">Built with a React 19/Vite frontend (GitHub Pages +
+            Capacitor Android) and a Node.js/Express backend (Render), Socket.IO signaling, MongoDB, Redis/Arcjet rate
+            limiting, and Cloudinary. Evaluated in an evidence-bounded case study of its pilot deployment (76 accounts,
+            74 consent records, 35 conversations, 7 key 202 passing automated checks): the audit verified server-managed
+            AES-256-GCM text encryption and per-conversation retention (24h or 15d), while surfacing scheduled
+            key-rotation gaps (6 of 56 boundaries), unencrypted media URLs and metadata, and residual identifiers in
+            consent and deletion records.</p>
+          <ul class="mt-8 grid gap-3 md:grid-cols-2">
+            <li class="font-mono text-sm"><span class="text-neon-lime">▹ </span>Server-managed AES-256-GCM text
+              encryption with versioned key sets &amp; scheduled rotation</li>
+            <li class="font-mono text-sm"><span class="text-neon-lime">▹ </span>WebRTC voice/video calling via Socket.IO
+              signaling, plus 24h / 15d message retention</li>
+            <li class="font-mono text-sm"><span class="text-neon-lime">▹ </span>JWT &amp; Google OAuth auth, bcrypt
+              hashing, strict CORS, Upstash Redis &amp; Arcjet WAF</li>
+            <li class="font-mono text-sm"><span class="text-neon-lime">▹ </span>202 passing automated checks (tamper,
+              JWT, injection) &amp; pilot-data audit</li>
+          </ul>
         </a>
         <article class="reveal glass neon-border group rounded-3xl p-8 md:p-12">
-          <div class="flex flex-wrap items-baseline justify-between gap-4"><div><span class="font-mono text-sm text-muted-foreground">02</span><h3 class="text-4xl font-bold md:text-5xl text-neon-pink">SafeInBox AI</h3><p class="mt-1 text-muted-foreground">Phishing &amp; malicious URL analyzer</p></div><span class="rounded-full border border-border px-3 py-1 font-mono text-xs">● IN PROGRESS</span></div>
-          <ul class="mt-8 grid gap-3 md:grid-cols-2"><li class="font-mono text-sm"><span class="text-neon-pink">▹ </span>Browser extension + local backend + CLI toolkit</li><li class="font-mono text-sm"><span class="text-neon-pink">▹ </span>ML models and rule-based checks for brand impersonation</li><li class="font-mono text-sm"><span class="text-neon-pink">▹ </span>Sender-domain mismatch detection, defanged URLs</li></ul>
+          <div class="flex flex-wrap items-baseline justify-between gap-4">
+            <div><span class="font-mono text-sm text-muted-foreground">02</span>
+              <h3 class="text-4xl font-bold md:text-5xl text-neon-pink">SafeInBox AI</h3>
+              <p class="mt-1 text-muted-foreground">Phishing &amp; malicious URL analyzer</p>
+            </div><span class="rounded-full border border-border px-3 py-1 font-mono text-xs">● IN PROGRESS</span>
+          </div>
+          <ul class="mt-8 grid gap-3 md:grid-cols-2">
+            <li class="font-mono text-sm"><span class="text-neon-pink">▹ </span>Browser extension + local backend + CLI
+              toolkit</li>
+            <li class="font-mono text-sm"><span class="text-neon-pink">▹ </span>ML models and rule-based checks for
+              brand impersonation</li>
+            <li class="font-mono text-sm"><span class="text-neon-pink">▹ </span>Sender-domain mismatch detection,
+              defanged URLs</li>
+          </ul>
         </article>
         <article class="reveal glass neon-border group rounded-3xl p-8 md:p-12">
-          <div class="flex flex-wrap items-baseline justify-between gap-4"><div><span class="font-mono text-sm text-muted-foreground">03</span><h3 class="text-4xl font-bold md:text-5xl text-neon-cyan">Adaptive Reading Aid</h3><p class="mt-1 text-muted-foreground">Accessibility extension for dyslexia</p></div><span class="rounded-full border border-border px-3 py-1 font-mono text-xs">● TEAM LEAD</span></div>
-          <ul class="mt-8 grid gap-3 md:grid-cols-2"><li class="font-mono text-sm"><span class="text-neon-cyan">▹ </span>Restyles any webpage: typography, spacing, contrast, overlays</li><li class="font-mono text-sm"><span class="text-neon-cyan">▹ </span>Bionic reading and audio playback modes</li><li class="font-mono text-sm"><span class="text-neon-cyan">▹ </span>Owned requirements through testing for a student team</li></ul>
+          <div class="flex flex-wrap items-baseline justify-between gap-4">
+            <div><span class="font-mono text-sm text-muted-foreground">03</span>
+              <h3 class="text-4xl font-bold md:text-5xl text-neon-cyan">Adaptive Reading Aid</h3>
+              <p class="mt-1 text-muted-foreground">Accessibility extension for dyslexia</p>
+            </div><span class="rounded-full border border-border px-3 py-1 font-mono text-xs">● TEAM LEAD</span>
+          </div>
+          <ul class="mt-8 grid gap-3 md:grid-cols-2">
+            <li class="font-mono text-sm"><span class="text-neon-cyan">▹ </span>Restyles any webpage: typography,
+              spacing, contrast, overlays</li>
+            <li class="font-mono text-sm"><span class="text-neon-cyan">▹ </span>Bionic reading and audio playback modes
+            </li>
+            <li class="font-mono text-sm"><span class="text-neon-cyan">▹ </span>Owned requirements through testing for a
+              student team</li>
+          </ul>
         </article>
       </div>
     </section>
 
     <section id="education" class="mx-auto max-w-6xl px-6 py-24">
-      <div class="reveal"><p class="font-mono text-sm text-neon-lime">// education</p><h2 class="mt-2 text-4xl font-bold md:text-6xl">Academic journey.</h2></div>
+      <div class="reveal">
+        <p class="font-mono text-sm text-neon-lime">// education</p>
+        <h2 class="mt-2 text-4xl font-bold md:text-6xl">Academic journey.</h2>
+      </div>
       <div class="mt-12 grid gap-6 md:grid-cols-2">
         <article class="reveal glass neon-border rounded-3xl p-8 md:col-span-2">
           <div class="flex flex-wrap items-start justify-between gap-4">
             <div>
               <p class="font-mono text-sm text-neon-cyan">Bachelor's degree</p>
-              <h3 class="mt-2 text-2xl font-bold md:text-3xl">Bachelor of Technology (B.Tech), Computer Science &amp; Engineering</h3>
+              <h3 class="mt-2 text-2xl font-bold md:text-3xl">Bachelor of Technology (B.Tech), Computer Science &amp;
+                Engineering</h3>
             </div>
-            <span class="rounded-full border border-neon-lime px-3 py-1 font-mono text-xs text-neon-lime">Expected 2027</span>
+            <span class="rounded-full border border-neon-lime px-3 py-1 font-mono text-xs text-neon-lime">Expected
+              2027</span>
           </div>
-          <p class="mt-4 text-muted-foreground">Parul Institute of Engineering &amp; Technology (PIET), Parul University — Vadodara, Gujarat</p>
+          <p class="mt-4 text-muted-foreground">Parul Institute of Engineering &amp; Technology (PIET), Parul University
+            — Vadodara, Gujarat</p>
         </article>
         <article class="reveal glass neon-border rounded-3xl p-8">
           <p class="font-mono text-sm text-neon-pink">2023</p>
@@ -181,13 +398,34 @@
     </section>
 
     <section id="experience" class="mx-auto max-w-6xl px-6 py-24">
-      <div class="reveal"><p class="font-mono text-sm text-neon-lime">// experience</p><h2 class="mt-2 text-4xl font-bold md:text-6xl">Job simulations.</h2></div>
+      <div class="reveal">
+        <p class="font-mono text-sm text-neon-lime">// experience</p>
+        <h2 class="mt-2 text-4xl font-bold md:text-6xl">Job simulations.</h2>
+      </div>
       <div class="mt-12">
         <div class="relative border-l-2 border-neon-pink pl-8">
-          <article class="reveal relative mb-10"><span aria-hidden="true" class="absolute -left-[41px] top-2 h-4 w-4 rounded-full bg-neon-pink shadow-[0_0_20px_var(--neon-pink)]"></span><h3 class="text-2xl font-bold">Cybersecurity <span class="text-neon-cyan">@ Mastercard</span></h3><p class="mt-1 text-muted-foreground">Identified phishing threats, assessed security gaps and designed targeted training.</p></article>
-          <article class="reveal relative mb-10"><span aria-hidden="true" class="absolute -left-[41px] top-2 h-4 w-4 rounded-full bg-neon-pink shadow-[0_0_20px_var(--neon-pink)]"></span><h3 class="text-2xl font-bold">Internal Audit <span class="text-neon-cyan">@ Goldman Sachs</span></h3><p class="mt-1 text-muted-foreground">Risk assessments and audits in Global Banking &amp; Markets.</p></article>
-          <article class="reveal relative mb-10"><span aria-hidden="true" class="absolute -left-[41px] top-2 h-4 w-4 rounded-full bg-neon-pink shadow-[0_0_20px_var(--neon-pink)]"></span><h3 class="text-2xl font-bold">Cybersecurity Analyst <span class="text-neon-cyan">@ TCS</span></h3><p class="mt-1 text-muted-foreground">Applied IAM principles and drafted technical documentation.</p></article>
-          <article class="reveal relative mb-10"><span aria-hidden="true" class="absolute -left-[41px] top-2 h-4 w-4 rounded-full bg-neon-pink shadow-[0_0_20px_var(--neon-pink)]"></span><h3 class="text-2xl font-bold">Advisors &amp; Consulting <span class="text-neon-cyan">@ Mastercard</span></h3><p class="mt-1 text-muted-foreground">Test &amp; Learn analysis for targeted marketing strategies.</p></article>
+          <article class="reveal relative mb-10"><span aria-hidden="true"
+              class="absolute -left-[41px] top-2 h-4 w-4 rounded-full bg-neon-pink shadow-[0_0_20px_var(--neon-pink)]"></span>
+            <h3 class="text-2xl font-bold">Cybersecurity <span class="text-neon-cyan">@ Mastercard</span></h3>
+            <p class="mt-1 text-muted-foreground">Identified phishing threats, assessed security gaps and designed
+              targeted training.</p>
+          </article>
+          <article class="reveal relative mb-10"><span aria-hidden="true"
+              class="absolute -left-[41px] top-2 h-4 w-4 rounded-full bg-neon-pink shadow-[0_0_20px_var(--neon-pink)]"></span>
+            <h3 class="text-2xl font-bold">Internal Audit <span class="text-neon-cyan">@ Goldman Sachs</span></h3>
+            <p class="mt-1 text-muted-foreground">Risk assessments and audits in Global Banking &amp; Markets.</p>
+          </article>
+          <article class="reveal relative mb-10"><span aria-hidden="true"
+              class="absolute -left-[41px] top-2 h-4 w-4 rounded-full bg-neon-pink shadow-[0_0_20px_var(--neon-pink)]"></span>
+            <h3 class="text-2xl font-bold">Cybersecurity Analyst <span class="text-neon-cyan">@ TCS</span></h3>
+            <p class="mt-1 text-muted-foreground">Applied IAM principles and drafted technical documentation.</p>
+          </article>
+          <article class="reveal relative mb-10"><span aria-hidden="true"
+              class="absolute -left-[41px] top-2 h-4 w-4 rounded-full bg-neon-pink shadow-[0_0_20px_var(--neon-pink)]"></span>
+            <h3 class="text-2xl font-bold">Advisors &amp; Consulting <span class="text-neon-cyan">@ Mastercard</span>
+            </h3>
+            <p class="mt-1 text-muted-foreground">Test &amp; Learn analysis for targeted marketing strategies.</p>
+          </article>
         </div>
         <h3 class="reveal mb-6 mt-16 font-mono text-neon-amber">[certifications]</h3>
         <div class="flex flex-wrap gap-3">
@@ -206,38 +444,73 @@
     </section>
 
     <section id="contact" class="mx-auto max-w-6xl px-6 py-24">
-      <div class="reveal"><p class="font-mono text-sm text-neon-lime">// contact</p><h2 class="mt-2 text-4xl font-bold md:text-6xl">Let's build something secure.</h2></div>
+      <div class="reveal">
+        <p class="font-mono text-sm text-neon-lime">// contact</p>
+        <h2 class="mt-2 text-4xl font-bold md:text-6xl">Let's build something secure.</h2>
+      </div>
       <div class="mt-12 grid gap-6 md:grid-cols-2">
-        <form id="contact-form" novalidate class="reveal glass neon-border relative overflow-hidden rounded-3xl p-8 text-left">
+        <form id="contact-form" novalidate
+          class="reveal glass neon-border relative overflow-hidden rounded-3xl p-8 text-left">
           <div class="space-y-4">
             <h3 class="font-mono text-neon-lime">&gt; send_message()</h3>
-            <div><label for="name" class="mb-1 block font-mono text-xs text-muted-foreground">name</label><input id="name" name="name" type="text" maxlength="100" autocomplete="name" placeholder="Your name" class="w-full rounded-2xl border border-border bg-background/60 px-4 py-3 outline-none transition focus:border-neon-lime focus:shadow-[0_0_20px_color-mix(in_oklab,var(--neon-lime)_35%,transparent)]"><p data-error-for="name" class="mt-1 text-sm text-destructive" hidden></p></div>
-            <div><label for="email" class="mb-1 block font-mono text-xs text-muted-foreground">email</label><input id="email" name="email" type="email" maxlength="255" autocomplete="email" placeholder="you@example.com" class="w-full rounded-2xl border border-border bg-background/60 px-4 py-3 outline-none transition focus:border-neon-lime focus:shadow-[0_0_20px_color-mix(in_oklab,var(--neon-lime)_35%,transparent)]"><p data-error-for="email" class="mt-1 text-sm text-destructive" hidden></p></div>
-            <div><label for="message" class="mb-1 block font-mono text-xs text-muted-foreground">message</label><textarea id="message" name="message" rows="5" maxlength="2000" placeholder="Tell me about your project or opportunity…" class="w-full rounded-2xl border border-border bg-background/60 px-4 py-3 outline-none transition focus:border-neon-lime focus:shadow-[0_0_20px_color-mix(in_oklab,var(--neon-lime)_35%,transparent)]"></textarea><p data-error-for="message" class="mt-1 text-sm text-destructive" hidden></p></div>
+            <div><label for="name" class="mb-1 block font-mono text-xs text-muted-foreground">name</label><input
+                id="name" name="name" type="text" maxlength="100" autocomplete="name" placeholder="Your name"
+                class="w-full rounded-2xl border border-border bg-background/60 px-4 py-3 outline-none transition focus:border-neon-lime focus:shadow-[0_0_20px_color-mix(in_oklab,var(--neon-lime)_35%,transparent)]">
+              <p data-error-for="name" class="mt-1 text-sm text-destructive" hidden></p>
+            </div>
+            <div><label for="email" class="mb-1 block font-mono text-xs text-muted-foreground">email</label><input
+                id="email" name="email" type="email" maxlength="255" autocomplete="email" placeholder="you@example.com"
+                class="w-full rounded-2xl border border-border bg-background/60 px-4 py-3 outline-none transition focus:border-neon-lime focus:shadow-[0_0_20px_color-mix(in_oklab,var(--neon-lime)_35%,transparent)]">
+              <p data-error-for="email" class="mt-1 text-sm text-destructive" hidden></p>
+            </div>
+            <div><label for="message"
+                class="mb-1 block font-mono text-xs text-muted-foreground">message</label><textarea id="message"
+                name="message" rows="5" maxlength="2000" placeholder="Tell me about your project or opportunity…"
+                class="w-full rounded-2xl border border-border bg-background/60 px-4 py-3 outline-none transition focus:border-neon-lime focus:shadow-[0_0_20px_color-mix(in_oklab,var(--neon-lime)_35%,transparent)]"></textarea>
+              <p data-error-for="message" class="mt-1 text-sm text-destructive" hidden></p>
+            </div>
             <p id="contact-status" class="text-sm text-neon-cyan" role="status" aria-live="polite" hidden></p>
-            <button type="submit" class="flex w-full items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground shadow-[0_0_30px_var(--neon-lime)] transition hover:scale-[1.03]">
-              <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg>
+            <button type="submit"
+              class="flex w-full items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground shadow-[0_0_30px_var(--neon-lime)] transition hover:scale-[1.03]">
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
               <span>Open email draft</span>
             </button>
           </div>
         </form>
         <div class="reveal glass neon-border flex h-full flex-col justify-center rounded-3xl p-10 text-center">
-          <a href="mailto:hanssureshsoni@gmail.com" class="animate-glitch text-6xl font-bold leading-none tracking-tighter md:text-8xl">HANS<br><span class="text-neon">SONI.</span></a>
+          <a href="mailto:hanssureshsoni@gmail.com"
+            class="animate-glitch text-6xl font-bold leading-none tracking-tighter md:text-8xl">HANS<br><span
+              class="text-neon">SONI.</span></a>
           <p class="mt-4 font-mono text-muted-foreground">Bharuch, Gujarat, India · +91 92657 88150</p>
           <div class="mt-8 flex flex-wrap justify-center gap-3" aria-label="Social profiles">
-            <a href="https://github.com/Hans-Soni" target="_blank" rel="noopener noreferrer" class="rounded-full border border-border px-6 py-2 font-mono transition hover:bg-primary hover:text-primary-foreground">GitHub</a>
-            <a href="https://www.linkedin.com/in/hans-soni-59b294352" target="_blank" rel="noopener noreferrer" class="rounded-full border border-border px-6 py-2 font-mono transition hover:bg-primary hover:text-primary-foreground">LinkedIn</a>
-            <a href="https://www.credly.com/users/hans-soni/badges/credly" target="_blank" rel="noopener noreferrer" class="rounded-full border border-border px-6 py-2 font-mono transition hover:bg-primary hover:text-primary-foreground">Credly</a>
-            <a href="https://www.skills.google/public_profiles/e68808c6-c66b-4b9d-bb3f-3aa6d3e7564f" target="_blank" rel="noopener noreferrer" class="rounded-full border border-border px-6 py-2 font-mono transition hover:bg-primary hover:text-primary-foreground">Google Skills</a>
-            <a href="mailto:hanssureshsoni@gmail.com" class="rounded-full border border-border px-6 py-2 font-mono transition hover:bg-primary hover:text-primary-foreground">Email</a>
+            <a href="https://github.com/Hans-Soni" target="_blank" rel="noopener noreferrer"
+              class="rounded-full border border-border px-6 py-2 font-mono transition hover:bg-primary hover:text-primary-foreground">GitHub</a>
+            <a href="https://www.linkedin.com/in/hans-soni-59b294352" target="_blank" rel="noopener noreferrer"
+              class="rounded-full border border-border px-6 py-2 font-mono transition hover:bg-primary hover:text-primary-foreground">LinkedIn</a>
+            <a href="https://www.credly.com/users/hans-soni/badges/credly" target="_blank" rel="noopener noreferrer"
+              class="rounded-full border border-border px-6 py-2 font-mono transition hover:bg-primary hover:text-primary-foreground">Credly</a>
+            <a href="https://www.skills.google/public_profiles/e68808c6-c66b-4b9d-bb3f-3aa6d3e7564f" target="_blank"
+              rel="noopener noreferrer"
+              class="rounded-full border border-border px-6 py-2 font-mono transition hover:bg-primary hover:text-primary-foreground">Google
+              Skills</a>
+            <a href="mailto:hanssureshsoni@gmail.com"
+              class="rounded-full border border-border px-6 py-2 font-mono transition hover:bg-primary hover:text-primary-foreground">Email</a>
           </div>
         </div>
       </div>
     </section>
 
-    <footer class="py-10 text-center font-mono text-xs text-muted-foreground">© 2026 Hans Soni · Security is in safe hands.</footer>
-    <div id="custom-cursor" aria-hidden="true" class="pointer-events-none fixed left-0 top-0 z-50 -ml-4 -mt-4 hidden h-8 w-8 rounded-full border-2 border-neon-pink mix-blend-screen md:block"></div>
+    <footer class="py-10 text-center font-mono text-xs text-muted-foreground">© 2026 Hans Soni · Security is in safe
+      hands.</footer>
+    <div id="custom-cursor" aria-hidden="true"
+      class="pointer-events-none fixed left-0 top-0 z-50 -ml-4 -mt-4 hidden h-8 w-8 rounded-full border-2 border-neon-pink mix-blend-screen md:block">
+    </div>
   </div>
   <script src="script.js"></script>
 </body>
+
 </html>
