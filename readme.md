@@ -61,12 +61,12 @@ Design-system resources retained from the earlier Organic theme. The current por
 - The top progress indicator follows page scrolling.
 - Cards tilt on pointer devices; reduced-motion settings disable animations.
 - The Samवाद card opens the live chat project; phones and tablets use the top-right menu to navigate sections.
-- The contact form validates fields and opens a prefilled `mailto:` draft for the visitor to review and send.
+- The contact form validates fields and opens a prefilled [hanssureshsoni@gmail.com](mailto:hanssureshsoni@gmail.com) draft for the visitor to review and send.
 
 ## Portfolio content
 
 - **Samवाद** — Secure real-time chat application: [open project](https://hans-soni.github.io/Let-s-Connect/).
-- **SafeInBox AI** — Phishing and malicious URL analyzer.
+- **SafeInBox AI** — Phishing and malicious URL analyzer extention: [open project](https://hans-soni.github.io/SafeInBox-AI/).
 - **Adaptive Reading Aid** — Accessibility extension for dyslexia, built with a student team.
 - **Education** — B.Tech in Computer Science & Engineering at PIET, Parul University (expected 2027); Class XII (2023) and Class X (2021).
 - **Experience simulations** — Mastercard, Goldman Sachs, and TCS.
