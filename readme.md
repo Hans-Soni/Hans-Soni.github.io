@@ -71,3 +71,8 @@ Design-system resources retained from the earlier Organic theme. The current por
 - **Education** — B.Tech in Computer Science & Engineering at PIET, Parul University (expected 2027); Class XII (2023) and Class X (2021).
 - **Experience simulations** — Mastercard, Goldman Sachs, and TCS.
 - **Achievement** — Top 3 in the Google Skills Diamond League.
+
+
+## 📄 License & Attribution
+
+Developed with craftsmanship by **Hans Soni**. Distributed under the [ISC License](LICENSE.md) and [MIT License](LICENSE).
